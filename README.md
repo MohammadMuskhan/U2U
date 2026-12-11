@@ -4,7 +4,7 @@ An AI-powered waste classification project that identifies waste using a deep le
 
 Live Website
 
-Open TrashTrack AI Website
+[Open TrashTrack AI Website](https://trashtrack-ry4gefkqspbpvpln9ulh3c.streamlit.app/)
 
 Technologies Used
 
